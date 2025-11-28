@@ -1,0 +1,312 @@
+body{
+    margin:0;
+    background-image: url("background.jpeg");
+    background-repeat: no-repeat;
+    background-size: cover; 
+    background-position: center center;
+    background-attachment: fixed; 
+    
+}
+.header{
+    background-image: url(header\ web.png);
+    width: 1300px;
+    height: 200px;
+    top: 0px;
+    border: #ee5a84;
+    border-radius: 10px;
+  
+}
+
+
+.nav-list {
+    list-style: none;
+    display: flex;
+    gap: 12px;
+    padding: 0;
+    margin: 0;
+}
+
+
+.navigator {
+    display: flex;
+    justify-content: center;
+    background: rgba(255, 255, 255, 0.35);
+    padding: 18px 0;
+    width: 100%;
+    position: relative;
+}
+
+
+.nav-list .tab {
+    display: block;
+    padding: 10px 25px;
+    height: 45px;
+    line-height: 45px;
+    border-radius: 10px 10px 6px 6px;
+    font-family: "Trebuchet MS", Arial;
+    font-weight: bold;
+    font-size: 16px;
+    text-decoration: none;
+    color: white;
+    border: 2px solid rgba(255,255,255,0.7);
+    box-shadow: 0 4px 0 rgba(0,0,0,0.15);
+    transition: 0.15s ease;
+}
+
+
+.nav-list .tab:hover {
+    transform: translateY(-3px);
+}
+
+
+.home      { background: linear-gradient(to bottom, #ffe0f0, #ff7aa8); }
+.sdgs      { background: linear-gradient(to bottom, #fff2b8, #ffcf4d); }
+.kerjasama { background: linear-gradient(to bottom, #dff4ff, #8ed3ff); }
+.c         { background: linear-gradient(to bottom, #ffdee8, #ff7f9f); }
+.abtus     { background: linear-gradient(to bottom, #fff4b8, #ffd14a); }
+
+
+.dropdown {
+    position: relative;
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    top: 60px;
+    left: 0;
+    background: #ffffffee;
+    backdrop-filter: blur(5px);
+    border-radius: 10px;
+    min-width: 200px;
+    padding: 8px 0;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    z-index: 20;
+}
+
+.dropdown-content a {
+    display: block;
+    padding: 10px 16px;
+    text-decoration: none;
+    font-family: "Trebuchet MS";
+    color: #ff4c93;
+    font-size: 15px;
+}
+
+.dropdown-content a:hover {
+    background: #ffe1ef;
+    color: #ff006f;
+}
+
+
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+
+.h2{
+   color: #ee5a84;
+   text-shadow: 5px 5px 5px #ffffff;
+   text-align: center;
+   font-size: 34px;
+   letter-spacing: 10px;
+   background-color: #bee1fe;
+   animation: fadeIn 1.5s ease-in-out;
+}
+
+/* Utk greeting */
+.greeting{
+    background: linear-gradient(to bottom right, #fff7fd, #ffe3ee);
+    width: 900px;
+    padding: 40px 55px;
+    border-radius: 20px;
+    border: 4px solid #ffb9d8;
+    margin: 40px auto 110px auto;
+    animation: fadeIn 1.8s ease;
+    box-shadow: 0 0 18px rgba(255, 185, 215, 0.45);
+    text-align: center;
+}
+
+
+.greeting h2{
+    font-size: 55px;
+    font-weight: 900;
+    color: #ff6fa6;
+    margin-bottom: 20px;
+    letter-spacing: 3px;
+    text-shadow: 0 0 8px #ffd6e8;
+}
+
+
+.hi-intro{
+    font-size: 22px;
+    color: #50392e;
+    margin-bottom: 20px;
+    font-family: "Georgia";
+}
+
+
+.hi-text{
+    font-size: 18px;
+    line-height: 1.8;
+    color: #4d3b33;
+    text-align: justify;
+    margin-top: 10px;
+    font-family: "Georgia";
+}
+
+
+.quote{
+    margin-top: 30px;
+    background: #fff;
+    padding: 20px 25px;
+    border-radius: 15px;
+    color: #ff4c93;
+    font-size: 20px;
+    font-style: italic;
+    box-shadow: 0 0 12px rgba(255, 170, 207, 0.35);
+}
+
+.dotted-line {
+            border: none;
+            border-top: 5px dotted rgb(255, 123, 182); 
+            width: 100%;
+            margin: uto; 
+            filter: drop-shadow(0 0 6px rgb(255, 255, 255));
+            opacity: 1; 
+            }
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(15px); }
+    to   { opacity: 1; transform: translateY(0); }
+}
+
+.outer-box {
+    width: 900px;
+    margin: 50px auto;
+    padding: 35px;
+    background: linear-gradient(to bottom right, #fff6fb, #ffe9f4);
+    border-radius: 18px;
+    border: 4px solid #ffb9d8;
+    box-shadow: 0 0 18px rgba(255, 185, 212, 0.45);
+    animation: fadeIn 1.2s ease;
+}
+
+
+.penjelasan, .visi {
+    background: #e5ffcf;
+    padding: 25px 30px;
+    border-radius: 15px;
+    border: 3px solid #c8ffae;
+    box-shadow: 0 0 12px rgba(180, 255, 165, 0.4);
+    width: 90%;
+    margin: 25px auto;
+    animation: fadeIn 1.7s ease;
+}
+
+
+.penjelasan p, .visi p {
+    font-family: "Georgia";
+    font-size: 19px;
+    line-height: 1.8;
+    color: #3b4b2e;
+    text-align: center;
+}
+
+
+.penjelasan:hover, .visi:hover {
+    transform: scale(1.03);
+    transition: 0.3s ease;
+    box-shadow: 0 0 20px rgba(180,255,165,0.55);
+}
+
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(14px); }
+    to   { opacity: 1; transform: translateY(0); }
+}
+/* 17 tujuan sdgs */
+
+.text{
+    color: rgb(255, 170, 207);
+    text-align: center;
+    font-size: 45px;
+    font-weight: bold;
+    background-color: rgb(255, 255, 181);;
+}
+.tujuan{
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 18px;
+            max-width: 1000px;
+            justify-content: center;
+            margin: 0 auto;
+            object-fit: cover;
+            padding: 20px;
+            
+            }
+            
+            .item{
+            text-align: center;
+            background-image: linear-gradient(to right, rgb(255, 216, 168), rgb(255, 148, 185));               
+            display: inline-block;                 
+            padding: 6px 12px;                     
+            border-radius: 12px;                    
+            margin-top: 10px;
+            color: rgb(255, 255, 255);              
+            font-family: "Chalkboard";
+            font-size: large;
+            text-align: justify;
+            transition: all 0.3s ease, box-shadow 0.3s ease; 
+
+            }
+            
+            @font-face {
+            font-family:"Chalkboard";
+            src: url(Chalkboard-Regular.ttf);}
+
+            .item:hover{
+            transform: scale(1.05);
+            box-shadow: 0 2px 6px rgba(255, 182, 193, 0.4); 
+            transition: all 0.4s ease;
+                      
+            }
+
+            .tujuan img{
+            width: 150px;
+            height: 150px;
+            object-fit: cover;
+            border-radius: 20px;
+            border: 4px solid rgb(255, 188, 220);
+            box-shadow: 0 4px 12px rgba(255, 182, 193, 0.5);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            display: block;
+            margin: auto;
+            }
+
+            img:hover {
+            transition: all 0.4s ease;
+            transform: scale(1.05);
+            box-shadow: 0 0 2px 1px
+            rgb(255, 155, 216); 
+            }
+            
+.box2 {
+        background: #ffffff;
+        padding: 40px;
+        margin: 40px auto;
+        width: 90%;
+        border-radius: 10px;
+        font-size: 22px;
+        line-height: 1.6;
+        text-align: justify;
+    }
+
+.box2 p{
+    font-size: 18px;
+    line-height: 1.7;
+    font-family: "Comic Sans Ms";
+    color:#ff6d94;
+    text-align: justify;
+}
+

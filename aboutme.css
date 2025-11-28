@@ -1,0 +1,173 @@
+body{
+    margin:0;
+    background-image: url("background.jpeg");
+    background-repeat: no-repeat;
+    background-size: cover; 
+    background-position: center center;
+    background-attachment: fixed; 
+    
+}
+.header{
+    background-image: url(header\ web.png);
+    width: 1300px;
+    height: 200px;
+    top: 0px;
+  
+}
+
+
+.nav-list {
+    list-style: none;
+    display: flex;
+    gap: 12px;
+    padding: 0;
+    margin: 0;
+}
+
+
+.navigator {
+    display: flex;
+    justify-content: center;
+    background: rgba(255, 255, 255, 0.35);
+    padding: 18px 0;
+    width: 100%;
+}
+
+
+.nav-list .tab {
+    display: block;
+    padding: 10px 25px;
+    height: 45px;
+    line-height: 45px;
+    border-radius: 10px 10px 6px 6px;
+    font-family: "Trebuchet MS", Arial;
+    font-weight: bold;
+    font-size: 16px;
+    text-decoration: none;
+    color: white;
+    border: 2px solid rgba(255,255,255,0.7);
+    box-shadow: 0 4px 0 rgba(0,0,0,0.15);
+    transition: 0.15s ease;
+}
+
+
+.nav-list .tab:hover {
+    transform: translateY(-3px);
+}
+
+
+.home      { background: linear-gradient(to bottom, #ffe0f0, #ff7aa8); }
+.sdgs      { background: linear-gradient(to bottom, #fff2b8, #ffcf4d); }
+.kerjasama { background: linear-gradient(to bottom, #dff4ff, #8ed3ff); }
+.c         { background: linear-gradient(to bottom, #ffdee8, #ff7f9f); }
+.abtus     { background: linear-gradient(to bottom, #fff4b8, #ffd14a); }
+
+
+.dropdown {
+    position: relative;
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    top: 60px;
+    left: 0;
+    background: #ffffffee;
+    backdrop-filter: blur(5px);
+    border-radius: 10px;
+    min-width: 200px;
+    padding: 8px 0;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    z-index: 20;
+}
+
+.dropdown-content a {
+    display: block;
+    padding: 10px 16px;
+    text-decoration: none;
+    font-family: "Trebuchet MS";
+    color: #ff4c93;
+    font-size: 15px;
+}
+
+.dropdown-content a:hover {
+    background: #ffe1ef;
+    color: #ff006f;
+}
+
+
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+.hello{
+    display: block;
+    margin: auto;
+    height: 300px;
+    width: 500px;
+}
+
+
+
+.chiikawa-icon {
+    width: 150px;
+    display: block;
+    margin: auto;
+    animation: floaty 2s ease-in-out infinite;
+}
+
+.pink-container{
+    width:100%;
+    padding:40px 0;
+    display:flex;
+    justify-content:center;
+    background-image: url();
+}
+.white-box{
+    width:900px;
+    background:white;
+    border-radius:25px;
+    box-shadow:0 6px 18px rgba(255,120,190,0.35);
+    padding:40px 45px;
+    text-align:center;
+    margin: 40px auto;
+}
+
+
+.chiikawa{
+    width:220px;
+    height: 150px;
+    display:block;
+    margin:0 auto 15px auto;
+    animation: shake 2s infinite ease-in-out;
+}
+
+
+@keyframes shake{
+    0%{transform:translateY(0);}
+    50%{transform:translateY(-10px);}
+    100%{transform:translateY(0);}
+}
+.thankyou{
+    display: block;
+    margin: auto;
+    height: 300px;
+    width: 500px;
+}
+
+.white-box p{
+    font-size:20px;
+    
+    line-height:1.8;
+    padding:12px 25px;
+    border-radius:20px;
+    background:#fff4fb;
+    text-align:center;
+    font-family: "SpunkyPiano";
+    color: #f479c5;
+    word-spacing: 11px;
+
+            }
+            @font-face {
+            font-family:"SpunkyPiano";
+            src: url(spunkypiano.otf);}

@@ -1,0 +1,199 @@
+body{
+    margin:0;
+    background-image: url("background2.jpeg");
+    background-repeat: no-repeat;
+    background-size: cover; 
+    background-position: center center;
+    background-attachment: fixed; 
+    
+}
+.header{
+    background-image: url(header\ web.png);
+    width: 1300px;
+    height: 200px;
+    top: 0px;
+  
+}
+
+
+.nav-list {
+    list-style: none;
+    display: flex;
+    gap: 12px;
+    padding: 0;
+    margin: 0;
+}
+
+
+.navigator {
+    display: flex;
+    justify-content: center;
+    background: rgba(255, 255, 255, 0.35);
+    padding: 18px 0;
+    width: 100%;
+}
+
+
+.nav-list .tab {
+    display: block;
+    padding: 10px 25px;
+    height: 45px;
+    line-height: 45px;
+    border-radius: 10px 10px 6px 6px;
+    font-family: "Trebuchet MS", Arial;
+    font-weight: bold;
+    font-size: 16px;
+    text-decoration: none;
+    color: white;
+    border: 2px solid rgba(255,255,255,0.7);
+    box-shadow: 0 4px 0 rgba(0,0,0,0.15);
+    transition: 0.15s ease;
+}
+
+
+.nav-list .tab:hover {
+    transform: translateY(-3px);
+}
+
+
+.home      { background: linear-gradient(to bottom, #ffe0f0, #ff7aa8); }
+.sdgs      { background: linear-gradient(to bottom, #fff2b8, #ffcf4d); }
+.kerjasama { background: linear-gradient(to bottom, #dff4ff, #8ed3ff); }
+.c         { background: linear-gradient(to bottom, #ffdee8, #ff7f9f); }
+.abtus     { background: linear-gradient(to bottom, #fff4b8, #ffd14a); }
+
+
+.dropdown {
+    position: relative;
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    top: 60px;
+    left: 0;
+    background: #ffffffee;
+    backdrop-filter: blur(5px);
+    border-radius: 10px;
+    min-width: 200px;
+    padding: 8px 0;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    z-index: 20;
+}
+
+.dropdown-content a {
+    display: block;
+    padding: 10px 16px;
+    text-decoration: none;
+    font-family: "Trebuchet MS";
+    color: #ff4c93;
+    font-size: 15px;
+}
+
+.dropdown-content a:hover {
+    background: #ffe1ef;
+    color: #ff006f;
+}
+
+
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+
+.toppart {
+    width: 90%;
+    margin: 40px auto;
+    display: grid;
+    grid-template-columns: 30% 70%;
+    grid-template-rows: auto auto;
+    gap: 25px;
+}
+
+
+.peran {
+    grid-column: 1;
+    grid-row: 1;
+    background: rgba(255,255,255,0.7);
+    padding: 25px;
+    border-radius: 15px;
+    min-height: 350px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+}
+
+
+.tindakanreal {
+    grid-column: 1;
+    grid-row: 2;
+    background: rgba(255,255,255,0.7);
+    padding: 25px;
+    border-radius: 15px;
+    min-height: 180px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+}
+
+
+.solusi1 {
+    grid-column: 2;
+    grid-row: 1;
+    background: rgba(255,255,255,0.8);
+    padding: 25px;
+    border-radius: 15px;
+    min-height: 200px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+}
+
+
+.bottompart {
+    grid-column: 2;
+    grid-row: 2;
+    display: grid;
+    grid-template-columns: 50% 50%;
+    gap: 25px;
+}
+
+
+.nilaiserviam {
+    background: rgba(255,255,255,0.8);
+    padding: 25px;
+    border-radius: 15px;
+    min-height: 300px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+}
+
+/* KOTAK PENGALAMAN */
+.pengalaman {
+    background: rgba(255,255,255,0.8);
+    padding: 25px;
+    border-radius: 15px;
+    min-height: 300px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+}
+
+
+.peran h2, .solusi1 h2, .nilaiserviam h2, .pengalaman h2 {
+    font-family: "Comic Sans MS";
+    font-size: 35px;
+    font-weight: 900;
+    background: linear-gradient(90deg,#ffd86b,#ff9ac6,#97e9ff,#c9a4ff);
+    -webkit-background-clip:text;
+    color: transparent;
+    padding: 10px 18px;
+    border-radius: 14px;
+    display:inline-block;
+    text-shadow:0 3px 10px rgba(0,0,0,0.1);
+    animation: pop 0.9s ease-out;
+}
+
+.peran p, .tindakanreal p, .solusi1 p, .solusi2 p, .nilaiserviam p, .pengalaman p {
+    font-size: 18px;
+    line-height: 1.7;
+    font-family: "Comic Sans Ms";
+    color:#ff6d94;
+    text-align: justify;
+}
+
+
+.peran, .tindakanreal, .solusi1, .nilaiserviam, .pengalaman {
+    margin-bottom: 35px; 
+}

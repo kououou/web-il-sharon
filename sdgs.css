@@ -1,0 +1,217 @@
+body{
+    margin:0;
+    background-image: url("background2.jpeg");
+    background-repeat: no-repeat;
+    background-size: cover; 
+    background-position: center center;
+    background-attachment: fixed; 
+     font-family: "Poppins", "Trebuchet MS", Arial, sans-serif;
+    
+}
+.header{
+    background-image: url(header\ web.png);
+    width: 1300px;
+    height: 200px;
+    top: 0px; 
+}
+
+.nav-list {
+    list-style: none;
+    display: flex;
+    gap: 12px;
+    padding: 0;
+    margin: 0;
+}
+
+
+.navigator {
+    display: flex;
+    justify-content: center;
+    background: rgba(255, 255, 255, 0.35);
+    padding: 18px 0;
+    width: 100%;
+}
+
+
+.nav-list .tab {
+    display: block;
+    padding: 10px 25px;
+    height: 45px;
+    line-height: 45px;
+    border-radius: 10px 10px 6px 6px;
+    font-family: "Trebuchet MS", Arial;
+    font-weight: bold;
+    font-size: 16px;
+    text-decoration: none;
+    color: white;
+    border: 2px solid rgba(255,255,255,0.7);
+    box-shadow: 0 4px 0 rgba(0,0,0,0.15);
+    transition: 0.15s ease;
+}
+
+
+.nav-list .tab:hover {
+    transform: translateY(-3px);
+}
+
+
+.home      { background: linear-gradient(to bottom, #ffe0f0, #ff7aa8); }
+.sdgs      { background: linear-gradient(to bottom, #fff2b8, #ffcf4d); }
+.kerjasama { background: linear-gradient(to bottom, #dff4ff, #8ed3ff); }
+.c         { background: linear-gradient(to bottom, #ffdee8, #ff7f9f); }
+.abtus     { background: linear-gradient(to bottom, #fff4b8, #ffd14a); }
+
+
+.dropdown {
+    position: relative;
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    top: 60px;
+    left: 0;
+    background: #ffffffee;
+    backdrop-filter: blur(5px);
+    border-radius: 10px;
+    min-width: 200px;
+    padding: 8px 0;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    z-index: 20;
+}
+
+.dropdown-content a {
+    display: block;
+    padding: 10px 16px;
+    text-decoration: none;
+    font-family: "Trebuchet MS";
+    color: #ff4c93;
+    font-size: 15px;
+}
+
+.dropdown-content a:hover {
+    background: #ffe1ef;
+    color: #ff006f;
+}
+
+
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+
+.title{
+    width: 115px;
+    height: 100px;
+    animation: floatTitle 3s ease-in-out infinite;
+}
+
+@keyframes floatTitle {
+    0% { transform: translateY(0); }
+    50% { transform: translateY(-8px); }
+    100% { transform: translateY(0); }
+}
+
+
+
+.sdgs-box{
+    
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1fr 2fr 0.7fr; 
+    gap: 20px;
+    padding: 20px 40px;
+    box-sizing: border-box;
+    height: 750px;        
+    align-items: flex-start;
+}
+.sdgs13{
+    margin-top: 100px;
+}
+
+.title{
+    margin-left: 18px;
+}
+
+
+.sdgs-box{
+    margin-top: 10px;                
+    height: 500px;
+    display: grid;
+    grid-template-columns: .9fr 2fr;
+    align-items: flex-start;
+    gap: 35px;
+}
+
+.sdgs13 img{
+    width: 330px;
+    margin-top: 5px;
+}
+
+
+.penjelasan,.indikator{
+    background:#ff9047;
+    padding:22px 25px;
+    font-size:17px;
+    line-height:1.52;
+    color:white;
+    border-radius: 20px;
+    text-align:justify;
+}
+
+
+
+.tujuansdgs13{
+    background:#c5ffbf;
+    padding:28px;
+    border-radius:20px;
+    font-family: "Comic Sans MS", "Baloo 2", cursive;
+    font-size:18px;
+    line-height:1.7;
+    color:#1f471f;
+    border:4px dashed #8ad98a;
+    box-shadow:0 4px 12px rgba(0,0,0,0.05);
+    transition:0.3s;
+}
+.tujuansdgs13:hover{
+    transform:scale(1.01);
+    background:#d0ffd1;
+}
+
+.tujuansdgskedua{
+    background:#e6ffe2;
+    padding:28px;
+    border-radius:20px;
+    font-family:"Comic Sans MS","Baloo 2",cursive;
+    font-size:18px;
+    line-height:1.7;
+    color:#2a4c2a;
+    border:4px dotted #a4e6a4;
+    box-shadow:0 4px 12px rgba(0,0,0,0.05);
+    transition:0.3s;
+}
+.tujuansdgskedua:hover{
+    transform:scale(1.01);
+    background:#f1ffee;
+}
+div.all{
+    background-color: rgb(232, 251, 230);
+    width: 1200px;
+    padding-bottom: 40px;   
+    margin-left: 25px;
+    border-radius: 10px;
+    border-width: 4px;
+    border-style:dashed;
+    border-color: #85c080;
+    animation: slideIn 2s ease-in-out;
+}
+
+
+.tujuan{
+    margin-top: 50px;
+}
+
+.almostall{margin-top: -60px;}
+
+
+

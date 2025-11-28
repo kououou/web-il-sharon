@@ -1,0 +1,161 @@
+body{
+    margin:0;
+    background-image: url("background2.jpeg");
+    background-repeat: no-repeat;
+    background-size: cover; 
+    background-position: center center;
+    background-attachment: fixed; 
+    
+}
+.header{
+    background-image: url(header\ web.png);
+    width: 1300px;
+    height: 200px;
+    top: 0px;
+  
+}
+
+
+.nav-list {
+    list-style: none;
+    display: flex;
+    gap: 12px;
+    padding: 0;
+    margin: 0;
+}
+
+
+.navigator {
+    display: flex;
+    justify-content: center;
+    background: rgba(255, 255, 255, 0.35);
+    padding: 18px 0;
+    width: 100%;
+}
+
+
+.nav-list .tab {
+    display: block;
+    padding: 10px 25px;
+    height: 45px;
+    line-height: 45px;
+    border-radius: 10px 10px 6px 6px;
+    font-family: "Trebuchet MS", Arial;
+    font-weight: bold;
+    font-size: 16px;
+    text-decoration: none;
+    color: white;
+    border: 2px solid rgba(255,255,255,0.7);
+    box-shadow: 0 4px 0 rgba(0,0,0,0.15);
+    transition: 0.15s ease;
+}
+
+
+.nav-list .tab:hover {
+    transform: translateY(-3px);
+}
+
+
+.home      { background: linear-gradient(to bottom, #ffe0f0, #ff7aa8); }
+.sdgs      { background: linear-gradient(to bottom, #fff2b8, #ffcf4d); }
+.kerjasama { background: linear-gradient(to bottom, #dff4ff, #8ed3ff); }
+.c         { background: linear-gradient(to bottom, #ffdee8, #ff7f9f); }
+.abtus     { background: linear-gradient(to bottom, #fff4b8, #ffd14a); }
+
+
+.dropdown {
+    position: relative;
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    top: 60px;
+    left: 0;
+    background: #ffffffee;
+    backdrop-filter: blur(5px);
+    border-radius: 10px;
+    min-width: 200px;
+    padding: 8px 0;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    z-index: 20;
+}
+
+.dropdown-content a {
+    display: block;
+    padding: 10px 16px;
+    text-decoration: none;
+    font-family: "Trebuchet MS";
+    color: #ff4c93;
+    font-size: 15px;
+}
+
+.dropdown-content a:hover {
+    background: #ffe1ef;
+    color: #ff006f;
+}
+
+
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+.h1{
+    text-align: center;
+    color: rgb(255, 255, 255);
+    text-shadow: rgb(140, 151, 255);
+    -webkit-text-stroke-color: #71bfff;
+    -webkit-text-stroke-width: 1px;
+    font-size: 30px;
+    font-weight: bolder;
+    transition: all 0.4s ease;
+    animation: fadeIn 1.5s ease-in-out;
+
+}
+h1:hover{
+    transform: scale(1.2);
+    color: rgb(255, 122, 231);
+    -webkit-text-stroke-color: #ffffff;
+
+     animation: fadeIn 1.5s ease-in-out;
+
+}
+
+h1{
+color: rgb(255, 119, 178);
+    text-align: center;
+    font-size: 45px;
+    font-weight: bold;
+    background-color: rgb(232, 255, 188);;
+}
+.tantangan, 
+.deforestasi, 
+.polusi{
+    width: 85%;
+    margin: 60px auto;
+    padding: 40px 45px;
+    background: rgba(255, 255, 240, 0.75);
+    border-radius: 25px;
+    box-shadow: 0 6px 22px rgba(255, 118, 118, 0.15);
+    backdrop-filter: blur(6px);
+    border: 1px solid rgba(255, 230, 160, 0.75);
+    animation: fadeIn 0.8s ease-out;
+}
+
+.tantangan, 
+.deforestasi, 
+.polusi h2{
+    color: #ff006f;
+}
+
+.tantangan, 
+.deforestasi, 
+.polusi p{
+    color: #ff006f;
+    font-size: large;
+}
+
+.deforestation{
+    width: 350px;
+    height: 200px;
+}
